@@ -1,12 +1,13 @@
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2EA44F&lines=Hi+there%2C+I'm+Sena+Do%C4%9Fan!+%F0%9F%91%8B;AI+%26+Machine+Learning+%7C+Software+Engineering;Building+AI-powered+web+%26+mobile+apps" alt="Typing Effect" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2EA44F&lines=Hi+there%2C+I'm+Sena+Do%C4%9Fan!+%F0%9F%91%8B;AI+%26+Machine+Learning+%7C+Software+Engineering;Building+AI-powered+web+%26+mobile+apps;Detecting+AI-generated+speech+in+Turkish" alt="Typing Effect" />
   </a>
 </p>
 
 I'm a **4th-year Software Engineering student at Fırat University**, focused on bringing machine learning into real products, from training models to shipping them inside web and mobile apps.
 
-- 🤖 **AI & Machine Learning:** neural networks, computer vision and LLM-powered applications
+- 🔬 **Currently building:** [Turkish Audio Deepfake Detection](https://github.com/senadogan23/turkish-audio-deepfake-detection), my graduation project
+- 🤖 **AI & Machine Learning:** neural networks, computer vision, speech/audio and LLM-powered applications
 - 📱 **Mobile Development:** cross-platform apps with Flutter & Dart
 - 🛡️ **Security:** container security and secure coding practices
 - 👩‍💻 **Community:** bootcamps, hackathons and volunteering
@@ -17,6 +18,7 @@ I'm a **4th-year Software Engineering student at Fırat University**, focused on
 
 | Project | What it does | Tech |
 |---|---|---|
+| **[Turkish Audio Deepfake Detection](https://github.com/senadogan23/turkish-audio-deepfake-detection)** 🚧 | Detecting AI-generated (cloned) speech in Turkish: real/synthetic dataset, deep learning models and a mobile warning app *(graduation project, in progress)* | Python · PyTorch · Flutter |
 | **[Neural Network from Scratch](https://github.com/senadogan23/neural-network-from-scratch)** | Handwritten digit recognition with a neural network written in pure NumPy, 98.3% test accuracy, works on photos of your own handwriting | Python · NumPy |
 | **[Agentic Notes](https://github.com/senadogan23/agentic-notes)** | AI study agent with session memory: document analysis, summaries and active-recall question generation | Python · Streamlit · Groq · Llama 3.3 |
 | **[HepataVision AI](https://github.com/senadogan23/HepataVision-AI)** | Liver disease prediction from blood test results, comparing 6 ML models with ROC/AUC and feature-importance analysis (team project) | Python · scikit-learn · XGBoost |
@@ -61,6 +63,8 @@ I'm a **4th-year Software Engineering student at Fırat University**, focused on
 ### 📚 Currently Exploring
 
 <p>
+  <img src="https://img.shields.io/badge/Speech%20%26%20Audio%20AI-8A2BE2?style=flat-square" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/AI%20Agents-10A37F?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/LLMs-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" />
   <img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white" />
