@@ -1,6 +1,6 @@
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2EA44F&lines=Hi+there%2C+I'm+Sena+Do%C4%9Fan!+%F0%9F%91%8B;AI+%26+Machine+Learning+%7C+Software+Engineering;Building+AI-powered+web+%26+mobile+apps;Detecting+AI-generated+speech+in+Turkish" alt="Typing Effect" />
+        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=2EA44F&width=500&lines=Hi+there%2C+I'm+Sena+Do%C4%9Fan!+%F0%9F%91%8B;Software+Engineering+Student" alt="Typing Effect" />
   </a>
 </p>
 
